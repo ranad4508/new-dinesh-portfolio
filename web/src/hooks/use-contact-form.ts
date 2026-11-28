@@ -3,6 +3,7 @@ import { useCallback, useState, type ChangeEvent, type FormEvent, type RefObject
 import { useContent } from '@/content/use-content'
 import { EmailError, sendContactMessage } from '@/lib/email'
 import {
+  HONEYPOT_FIELD,
   contactFields,
   emptyContact,
   validateContact,
@@ -51,9 +52,11 @@ export function useContactForm(formRef: RefObject<HTMLFormElement | null>) {
         return
       }
 
-      // Honeypot: real visitors never see or fill this field. Pretend success for bots.
-      const trap = formRef.current?.elements.namedItem('company')
+      // Spam trap: real visitors never see or fill this field. Pretend success for bots.
+      const trap = formRef.current?.elements.namedItem(HONEYPOT_FIELD)
       if (trap instanceof HTMLInputElement && trap.value) {
+        // Never silent: if autofill ever trips this for a real person, it shows up in the console.
+        console.warn('[contact] Spam trap was filled in — message NOT sent.')
         setStatus('sent')
         return
       }

@@ -7,7 +7,7 @@ import { SpotlightCard } from '@/components/ui/spotlight-card'
 import { useContactForm } from '@/hooks/use-contact-form'
 import { useContent } from '@/content/use-content'
 import { buildMailto } from '@/lib/email'
-import { limits, type ContactValues } from '@/lib/validation'
+import { HONEYPOT_FIELD, limits, type ContactValues } from '@/lib/validation'
 import { cn, ease } from '@/lib/utils'
 
 const inputStyles =
@@ -163,11 +163,21 @@ export function ContactForm() {
                 onChange={onChange}
               />
 
-              {/* Honeypot — hidden from people and assistive tech; bots tend to fill it in. */}
+              {/* Spam trap — hidden from people and assistive tech; bots tend to fill every input. The name/label are
+                  intentionally meaningless so autofill and password managers leave it alone. */}
               <div aria-hidden className="absolute -left-[9999px] h-0 w-0 overflow-hidden">
                 <label>
-                  Company
-                  <input type="text" name="company" tabIndex={-1} autoComplete="off" />
+                  Leave this field empty
+                  <input
+                    type="text"
+                    name={HONEYPOT_FIELD}
+                    tabIndex={-1}
+                    autoComplete="off"
+                    data-lpignore="true"
+                    data-1p-ignore="true"
+                    data-bwignore="true"
+                    data-form-type="other"
+                  />
                 </label>
               </div>
 

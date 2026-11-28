@@ -12,6 +12,12 @@ export type ContactErrors = Partial<Record<keyof ContactValues, string>>
 export const emptyContact: ContactValues = { name: '', email: '', subject: '', phone: '', message: '' }
 
 /** Field order, used to focus the first invalid field. */
+/**
+ * Name of the hidden spam-trap input. Deliberately NOT a name browsers/password managers autofill
+ * (an earlier "company" field got auto-filled for real visitors, silently swallowing their messages).
+ */
+export const HONEYPOT_FIELD = 'hp_leave_blank'
+
 export const contactFields = ['name', 'email', 'subject', 'phone', 'message'] as const
 
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/
