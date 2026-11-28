@@ -1,0 +1,142 @@
+{
+  "profile/about": {
+    "publicId": "dinesh-portfolio-new/profile/about",
+    "width": 960,
+    "height": 1280,
+    "format": "webp",
+    "bytes": 65848
+  },
+  "logos/was-media": {
+    "publicId": "dinesh-portfolio-new/logos/was-media",
+    "width": 256,
+    "height": 256,
+    "format": "webp",
+    "bytes": 20550
+  },
+  "logos/ksw-techzone": {
+    "publicId": "dinesh-portfolio-new/logos/ksw-techzone",
+    "width": 200,
+    "height": 200,
+    "format": "webp",
+    "bytes": 14972
+  },
+  "logos/orchid-college": {
+    "publicId": "dinesh-portfolio-new/logos/orchid-college",
+    "width": 179,
+    "height": 179,
+    "format": "webp",
+    "bytes": 7884
+  },
+  "logos/nasa-college": {
+    "publicId": "dinesh-portfolio-new/logos/nasa-college",
+    "width": 180,
+    "height": 180,
+    "format": "webp",
+    "bytes": 6742
+  },
+  "logos/soo-jung-school": {
+    "publicId": "dinesh-portfolio-new/logos/soo-jung-school",
+    "width": 256,
+    "height": 143,
+    "format": "webp",
+    "bytes": 10670
+  },
+  "certificates/aws-cloud-practitioner": {
+    "publicId": "dinesh-portfolio-new/certificates/aws-cloud-practitioner",
+    "width": 1400,
+    "height": 1041,
+    "format": "webp",
+    "bytes": 46288
+  },
+  "certificates/git": {
+    "publicId": "dinesh-portfolio-new/certificates/git",
+    "width": 1400,
+    "height": 989,
+    "format": "webp",
+    "bytes": 58042
+  },
+  "certificates/python-pandas-numpy": {
+    "publicId": "dinesh-portfolio-new/certificates/python-pandas-numpy",
+    "width": 1400,
+    "height": 1041,
+    "format": "webp",
+    "bytes": 39728
+  },
+  "certificates/php-mysql": {
+    "publicId": "dinesh-portfolio-new/certificates/php-mysql",
+    "width": 1132,
+    "height": 1600,
+    "format": "webp",
+    "bytes": 56606
+  },
+  "certificates/js-bootstrap-php": {
+    "publicId": "dinesh-portfolio-new/certificates/js-bootstrap-php",
+    "width": 1132,
+    "height": 1600,
+    "format": "webp",
+    "bytes": 58396
+  },
+  "certificates/js-jquery-react": {
+    "publicId": "dinesh-portfolio-new/certificates/js-jquery-react",
+    "width": 1132,
+    "height": 1600,
+    "format": "webp",
+    "bytes": 58678
+  },
+  "certificates/frontend": {
+    "publicId": "dinesh-portfolio-new/certificates/frontend",
+    "width": 1400,
+    "height": 1981,
+    "format": "webp",
+    "bytes": 178460
+  },
+  "projects/resumebuilder": {
+    "publicId": "dinesh-portfolio-new/projects/resumebuilder",
+    "width": 1200,
+    "height": 546,
+    "format": "webp",
+    "bytes": 19288
+  },
+  "projects/gpt-3": {
+    "publicId": "dinesh-portfolio-new/projects/gpt-3",
+    "width": 1200,
+    "height": 520,
+    "format": "webp",
+    "bytes": 34182
+  },
+  "projects/emall": {
+    "publicId": "dinesh-portfolio-new/projects/emall",
+    "width": 810,
+    "height": 1800,
+    "format": "webp",
+    "bytes": 52492
+  },
+  "projects/nextgen": {
+    "publicId": "dinesh-portfolio-new/projects/nextgen",
+    "width": 1200,
+    "height": 523,
+    "format": "webp",
+    "bytes": 26400
+  },
+  "projects/gadgethub": {
+    "publicId": "dinesh-portfolio-new/projects/gadgethub",
+    "width": 1200,
+    "height": 524,
+    "format": "webp",
+    "bytes": 24562
+  },
+  "projects/job-sathi": {
+    "publicId": "dinesh-portfolio-new/projects/job-sathi",
+    "width": 810,
+    "height": 1800,
+    "format": "webp",
+    "bytes": 32028
+  },
+  "profile/hero-cutout": {
+    "publicId": "dinesh-portfolio-new/profile/hero-cutout",
+    "width": 1265,
+    "height": 2305,
+    "format": "png",
+    "bytes": 3809228
+  }
+}

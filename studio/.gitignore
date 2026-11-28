@@ -1,0 +1,13 @@
+# Dependencies & build output
+node_modules
+dist
+.sanity
+
+# Generated seed data (rebuild with `npm run seed`)
+seed/seed.ndjson
+
+# Env
+.env
+.env.*
+!.env.example
+*.local

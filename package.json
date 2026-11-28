@@ -1,0 +1,16 @@
+{
+  "name": "dinesh-portfolio",
+  "private": true,
+  "description": "Monorepo: web (Next.js site), studio (Sanity Studio), scripts (Cloudinary + seed tooling).",
+  "scripts": {
+    "dev": "npm --prefix web run dev",
+    "build": "npm --prefix web run build",
+    "start": "npm --prefix web run start",
+    "lint": "npm --prefix web run lint",
+    "typecheck": "npm --prefix web run typecheck",
+    "studio": "npm --prefix studio run dev",
+    "studio:deploy": "npm --prefix studio run deploy",
+    "seed": "npm --prefix studio run seed",
+    "install:all": "npm --prefix web install && npm --prefix studio install"
+  }
+}
