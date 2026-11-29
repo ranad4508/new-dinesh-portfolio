@@ -66,7 +66,7 @@ const profile = {
   email: 'ranad4508@gmail.com',
   phone: '+977 9865747518',
   location: 'Kathmandu, Nepal',
-  resumeUrl: 'https://drive.google.com/file/d/1MWAZKco0A-VIzIpiZINw165E820zHc-K/view?usp=sharing',
+  resumeUrl: 'https://drive.google.com/file/d/19981EorUwJV6prSJnpxCuWGAuCvqsF6E/view?usp=sharing',
   socials: keyed('social', [
     { label: 'GitHub', icon: 'github', url: 'https://github.com/ranad4508' },
     { label: 'LinkedIn', icon: 'linkedin', url: 'https://www.linkedin.com/in/dinesh-rana-616a18225/' },
